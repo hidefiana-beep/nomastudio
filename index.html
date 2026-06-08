@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="description" content="NOMA Studio — Interior Design & Styling Studio based in Bandung & Jakarta, Indonesia. We craft timeless residential and commercial interiors.">
+<meta name="theme-color" content="#1C1C1A">
+<meta property="og:title" content="NOMA Studio — Interior Design & Styling">
+<meta property="og:description" content="Crafting timeless interiors rooted in warmth, craft, and architectural precision.">
+<meta property="og:type" content="website">
+<title>NOMA Studio — Interior Design & Styling</title>
+
+  <link rel="preload" href="images/hero.jpg" as="image">
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" as="style">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- MOBILE MENU -->
+<div class="mm-overlay" id="mmOverlay" aria-hidden="true" onclick="closeMobileMenu()"></div>
+<div class="mm-panel" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Navigation menu">
+  <div class="mm-inner">
+    <div class="mm-logo">
+      <img src="images/logo-dark.png" alt="NOMA Studio" class="mm-logo-img" id="mmLogoImg" width="120" height="40">
+    </div>
+    <nav class="mm-nav" aria-label="Mobile navigation">
+      <ul class="mm-links">
+        <li class="mm-item" style="--i:0"><a href="#" onclick="showPage('home');closeMobileMenu()" aria-label="Home">Home</a></li>
+        <li class="mm-item" style="--i:1"><a href="#" onclick="showPage('portfolio');closeMobileMenu()" aria-label="Portfolio">Portfolio</a></li>
+        <li class="mm-item" style="--i:2"><a href="#" onclick="showPage('about');closeMobileMenu()" aria-label="About">About</a></li>
+        <li class="mm-item" style="--i:3"><a href="#" onclick="showPage('contact');closeMobileMenu()" aria-label="Contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="mm-footer">
+      <a href="#" class="mm-cta" onclick="showPage('contact');closeMobileMenu()" aria-label="Schedule a Consultation">Schedule a Consultation</a>
+      <p class="mm-tagline">Bandung &amp; Jakarta, Indonesia</p>
+    </div>
+  </div>
+</div>
+
+
+<!-- NAV -->
+<nav id="mainNav">
+  <div class="nav-logo">
+    <a href="#" onclick="showPage('home')">
+      <img src="images/logo-light.png" alt="NOMA Studio" class="logo-light" width="120" height="40">
+      <img src="images/logo-dark.png" alt="NOMA Studio" class="logo-dark" width="120" height="40">
+    </a>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#" onclick="showPage('home')">Home</a></li>
+    <li><a href="#" onclick="showPage('portfolio')">Portfolio</a></li>
+    <li><a href="#" onclick="showPage('about')">About</a></li>
+    <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+  </ul>
+  <a href="#" class="nav-cta" onclick="showPage('contact')">Schedule a Consultation</a>
+  <button class="nav-hamburger" id="hamburger"
+    onclick="document.getElementById('mobileMenu').classList.contains('open') ? closeMobileMenu() : openMobileMenu()"
+    aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileMenu">
+    <span class="hb-line hb-top"></span>
+    <span class="hb-line hb-mid"></span>
+    <span class="hb-line hb-bot"></span>
+  </button>
+</nav>
+
+<!-- ============ HOME PAGE ============ -->
+<div id="page-home" class="page active">
+
+  <!-- HERO -->
+  <section class="hero" style="padding:0">
+    <div class="hero-bg" id="heroBg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-eyebrow">Interior Design &amp; Styling Studio</div>
+      <h1 class="hero-title">Where <em>Spaces</em><br>Tell Stories</h1>
+      <p class="hero-sub">We craft interiors that transcend the ordinary — spaces of enduring beauty, rooted in craft, shaped by the lives lived within them.</p>
+      <a href="#" class="btn-primary" onclick="showPage('contact')">Schedule a Consultation</a>
+      <a href="#" class="btn-outline" onclick="showPage('portfolio')">View Portfolio</a>
+    </div>
+    <div class="hero-scroll">
+      <div class="hero-scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section class="intro fade-up">
+    <div class="intro-text">
+      <div class="section-eyebrow">About NOMA Studio</div>
+      <h2 class="section-title">Designed with<br><em>intention.</em><br>Built to last.</h2>
+      <p>NOMA Studio is an interior design and styling studio based between Bandung and Jakarta, Indonesia. We believe that the most meaningful spaces are those designed with patience, precision, and a deep understanding of the people who inhabit them.</p>
+      <p>Our work bridges the timeless and the contemporary — warm in spirit, rigorous in execution. Each project is a quiet dialogue between architecture, material, and light.</p>
+      <div class="intro-signature">— NOMA Studio</div>
+    </div>
+    <div class="intro-image fade-in">
+      <img loading="lazy" src="images/palem-3.jpg" fetchpriority="high" alt="NOMA Studio Interior">
+      <div class="intro-image-label">Dharmawangsa Residence</div>
+    </div>
+  </section>
+
+  <!-- FEATURED PROJECTS -->
+  <section style="padding:100px 48px;background:var(--warm-white)">
+    <div class="projects-header fade-up">
+      <div>
+        <div class="section-eyebrow">Selected Work</div>
+        <h2 class="section-title">Recent <em>Projects</em></h2>
+      </div>
+      <a href="#" class="view-all" onclick="showPage('portfolio')">View All Projects</a>
+    </div>
+    <div class="projects-grid fade-up">
+      <div class="project-card card-large" onclick="showPage('portfolio')">
+        <img loading="lazy" src="images/palem-2.jpg" alt="Palem Residence">
+        <div class="project-card-overlay"></div>
+        <div class="project-card-info">
+          <div class="project-card-name">Palem</div>
+          <div class="project-card-meta">Residential</div>
+        </div>
+      </div>
+      <div class="project-card card-medium" onclick="showPage('portfolio')">
+        <img loading="lazy" src="images/riviera-1.jpg" alt="Riviera">
+        <div class="project-card-overlay"></div>
+        <div class="project-card-info">
+          <div class="project-card-name">Riviera</div>
+          <div class="project-card-meta">Residential</div>
+        </div>
+      </div>
+      <div class="project-card card-wide" onclick="showPage('portfolio')">
+        <img loading="lazy" src="images/dharmawangsa.jpg" alt="Dharmawangsa">
+        <div class="project-card-overlay"></div>
+        <div class="project-card-info">
+          <div class="project-card-name">Dharmawangsa</div>
+          <div class="project-card-meta">Residential</div>
+        </div>
+      </div>
+      <div class="project-card card-wide2" onclick="showPage('portfolio')">
+        <img loading="lazy" src="images/permata-1.jpg" alt="Permata">
+        <div class="project-card-overlay"></div>
+        <div class="project-card-info">
+          <div class="project-card-name">Permata</div>
+          <div class="project-card-meta">Residential</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PHILOSOPHY -->
+  <section class="philosophy fade-up" style="padding:100px 48px">
+    <div>
+      <img loading="lazy" src="images/palem-5.jpg" alt="Design Philosophy" style="width:100%;height:600px;object-fit:cover;display:block">
+    </div>
+    <div class="philosophy-text">
+      <div class="section-eyebrow">Design Philosophy</div>
+      <h2 class="section-title">The quiet<br>power of<br><em>restraint.</em></h2>
+      <p>Good design does not shout. It settles — softly, into the lives of those who live within it. We pursue spaces that are both visually precise and deeply human: rooms that feel inevitable, as though they could not have existed any other way.</p>
+      <p>Our process begins with listening. We learn how you move through space, what materials speak to you, how light enters your home. From this understanding, we build something singular.</p>
+      <div class="philosophy-values">
+        <div class="philosophy-value">
+          <h4>Materiality</h4>
+          <p>Natural textures, honest materials, surfaces that deepen with time.</p>
+        </div>
+        <div class="philosophy-value">
+          <h4>Light</h4>
+          <p>Every space is shaped by its light — we design for morning and evening alike.</p>
+        </div>
+        <div class="philosophy-value">
+          <h4>Proportion</h4>
+          <p>Careful spatial relationships that create ease and visual harmony.</p>
+        </div>
+        <div class="philosophy-value">
+          <h4>Longevity</h4>
+          <p>Timeless over trendy. Spaces you will love for decades.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services fade-up">
+    <div style="text-align:center;max-width:600px;margin:0 auto 0">
+      <div class="section-eyebrow" style="display:block">What We Do</div>
+      <h2 class="section-title">Our <em>Services</em></h2>
+    </div>
+    <div class="services-grid">
+      <div class="service-item">
+        <div class="service-num">01</div>
+        <div class="service-name">Residential Interior Design</div>
+        <div class="service-desc">Complete interior design for homes, villas, and apartments — from concept through completion. Every detail considered, nothing left to chance.</div>
+      </div>
+      <div class="service-item">
+        <div class="service-num">02</div>
+        <div class="service-name">Commercial Interior Design</div>
+        <div class="service-desc">Hospitality, retail, and workplace environments that communicate brand values through thoughtful spatial design and material selection.</div>
+      </div>
+      <div class="service-item">
+        <div class="service-num">03</div>
+        <div class="service-name">Interior Styling</div>
+        <div class="service-desc">The final layer — furniture arrangement, art curation, accessories, and botanical elements that bring a completed interior to life.</div>
+      </div>
+      <div class="service-item">
+        <div class="service-num">04</div>
+        <div class="service-name">Design &amp; Build Coordination</div>
+        <div class="service-desc">Seamless oversight from design to delivery. We coordinate contractors, craftspeople, and suppliers to ensure your vision is executed flawlessly.</div>
+      </div>
+    </div>
+  </section>
+
+  
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner fade-up">
+    <div class="section-eyebrow" style="color:var(--taupe);margin-bottom:20px">Begin Your Project</div>
+    <h2 class="section-title"><em>Let's create</em><br>something beautiful.</h2>
+    <p>Every great interior begins with a conversation. Tell us about your vision — we'll take it from there.</p>
+    <a href="#" class="btn-cta" onclick="showPage('contact')">Schedule a Consultation</a>
+  </section>
+
+</div><!-- end home -->
+
+<!-- ============ PORTFOLIO PAGE ============ -->
+<div id="page-portfolio" class="page">
+
+  <div class="page-hero">
+    <div class="page-hero-bg" style="background-image:url('images/hero.jpg')"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+      <div class="section-eyebrow">Our Work</div>
+      <h1 style="font-family:var(--serif);font-size:clamp(44px,6vw,72px);font-weight:300;color:white;letter-spacing:-0.01em">Selected <em style="font-style:italic">Projects</em></h1>
+    </div>
+  </div>
+
+  <div class="portfolio-filter">
+    <span class="filter-label">Filter —</span>
+    <button class="filter-btn active" onclick="filterPortfolio('all',this)">All</button>
+    <button class="filter-btn" onclick="filterPortfolio('residential',this)">Residential</button>
+    <button class="filter-btn" onclick="filterPortfolio('commercial',this)">Commercial</button>
+    <button class="filter-btn" onclick="filterPortfolio('styling',this)">Styling</button>
+  </div>
+
+  <div class="portfolio-section">
+    <div class="portfolio-masonry">
+
+      <div class="portfolio-item" data-category="residential">
+        <img loading="lazy" src="images/palem-2.jpg" alt="Palem" class="tall">
+        <div class="portfolio-item-info">
+          <div class="portfolio-item-name">Palem</div>
+          <div class="portfolio-item-meta">Residential</div>
+        </div>
+      </div>
+
+      <div class="portfolio-item" data-category="residential">
+        <img loading="lazy" src="images/palem-3.jpg" alt="Palem" class="short">
+        <div class="portfolio-item-info">
+          <div class="portfolio-item-name">Palem</div>
+          <div class="portfolio-item-meta">Residential</div>
+        </div>
+      </div>
+
+      <div class="portfolio-item" data-category="residential">
+        <img loading="lazy" src="images/palem-5.jpg" alt="Riviera" class="tall">
+        <div class="portfolio-item-info">
+          <div class="portfolio-item-name">Palem</div>
+          <div class="portfolio-item-meta">Residential</div>
+        </div>
+      </div>
+
+      <div class="portfolio-item" data-category="residential">
+        <img loading="lazy" src="images/permata-1.jpg" alt="Riviera" class="square">
+        <div class="portfolio-item-info">
+          <div class="portfolio-item-name">Permata</div>
+          <div class="portfolio-item-meta">Residential</div>
+        </div>
+      </div>
+
+      <div class="portfolio-item" data-category="residential">
+        <img loading="lazy" src="images/permata-2.jpg" alt="Permata" class="tall">
+        <div class="portfolio-item-info">
+          <div class="portfolio-item-name">Permata</div>
+          <div class="portfolio-item-meta">Residential</div>
+        </div>
+      </div>
+
+      <div class="portfolio-item" data-category="residential">
+        <img loading="lazy" src="images/dharmawangsa-1.jpg" alt="Permata Living" class="short">
+        <div class="portfolio-item-info">
+          <div class="portfolio-item-name">Dharmawangsa</div>
+          <div class="portfolio-item-meta">Residential</div>
+        </div>
+      </div>
+
+      <div class="portfolio-item" data-category="residential">
+        <img loading="lazy" src="images/dharmawangsa.jpg" alt="Dharmawangsa" class="square">
+        <div class="portfolio-item-info">
+          <div class="portfolio-item-name">Dharmawangsa</div>
+          <div class="portfolio-item-meta">Residential</div>
+        </div>
+      </div>
+
+      <div class="portfolio-item" data-category="residential">
+        <img loading="lazy" src="images/dharmawangsa-2.jpg" alt="Palem Kitchen" class="short">
+        <div class="portfolio-item-info">
+          <div class="portfolio-item-name">Dharmawangsa</div>
+          <div class="portfolio-item-meta">Residential</div>
+        </div>
+      </div>
+
+      <div class="portfolio-item" data-category="residential">
+        <img loading="lazy" src="images/riviera-1.jpg" alt="Palem overview" class="tall">
+        <div class="portfolio-item-info">
+          <div class="portfolio-item-name">Riviera</div>
+          <div class="portfolio-item-meta">Residential</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <section class="cta-banner fade-up" style="padding:80px 48px">
+    <h2 class="section-title" style="color:var(--ivory)"><em>Have a project</em><br>in mind?</h2>
+    <p style="margin-top:16px">We'd love to hear about it.</p>
+    <a href="#" class="btn-cta" onclick="showPage('contact')" style="margin-top:40px">Get in Touch</a>
+  </section>
+
+</div><!-- end portfolio -->
+
+<!-- ============ ABOUT PAGE ============ -->
+<div id="page-about" class="page">
+
+  <div class="page-hero">
+    <div class="page-hero-bg" style="background-image:url('images/hero.jpg')"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+      <div class="section-eyebrow">The Studio</div>
+      <h1 style="font-family:var(--serif);font-size:clamp(44px,6vw,72px);font-weight:300;color:white;letter-spacing:-0.01em">About <em style="font-style:italic">NOMA</em></h1>
+    </div>
+  </div>
+
+  <div class="about-intro">
+    <div class="about-image fade-in">
+      <img loading="lazy" src="images/permata-2.jpg" alt="NOMA Studio">
+    </div>
+    <div class="about-text fade-up">
+      <div class="section-eyebrow">Our Story</div>
+      <h2 class="section-title">Born from a<br>love of <em>craft.</em></h2>
+      <p>NOMA Studio was founded on a simple conviction: that interior design, at its finest, is not about style — it is about life. About the texture of a morning, the quality of light at dusk, the feeling of arriving home.</p>
+      <p>Operating between Bandung and Jakarta, our team works with a select number of clients each year — ensuring that every project receives the depth of attention it deserves.</p>
+      <p>We are drawn to projects where architecture and interior design speak the same language, where material choices reflect both character and longevity, and where the result is not just beautiful but profoundly liveable.</p>
+    </div>
+  </div>
+
+  <!-- VALUES -->
+  <div class="about-values">
+    <div class="fade-up" style="text-align:center;max-width:560px;margin:0 auto">
+      <div class="section-eyebrow">What Guides Us</div>
+      <h2 class="section-title">Our <em>Values</em></h2>
+    </div>
+    <div class="about-values-grid fade-up">
+      <div class="about-value-card">
+        <h3>Intentional Design</h3>
+        <p>Every decision is made with purpose. We resist the arbitrary and embrace the considered — because spaces that are carefully thought through are spaces that endure.</p>
+      </div>
+      <div class="about-value-card">
+        <h3>Honest Materials</h3>
+        <p>We work with natural materials that tell the truth about what they are. Wood, stone, linen, plaster — surfaces that improve with age and bring warmth to everyday life.</p>
+      </div>
+      <div class="about-value-card">
+        <h3>Client Partnership</h3>
+        <p>We do not impose a signature aesthetic. We listen, understand, and translate your vision into spaces that feel intimately yours — elevated by our expertise.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOUNDER -->
+  <div class="founder-section fade-up">
+    <div class="founder-image">
+      <img loading="lazy" src="images/palem-2.jpg" alt="NOMA Studio Design Team">
+    </div>
+    <div class="founder-text">
+      <div class="section-eyebrow">The Founder</div>
+      <h2 class="section-title"><em>Shaped</em> by<br>architecture<br>and instinct.</h2>
+      <p>NOMA Studio was built by a team of designers who studied and practised across Indonesia's most architecturally rich cities. With experience spanning residential, hospitality, and commercial projects, our studio brings both technical rigor and a refined aesthetic sensibility to every engagement.</p>
+      <p>We believe the best interior design disappears into the background of a life well-lived — present in every moment, felt in every room.</p>
+      <div class="founder-quote">"We design for the person, not the photograph."</div>
+    </div>
+  </div>
+
+  <!-- APPROACH -->
+  <section style="padding:100px 48px;background:var(--warm-white)">
+    <div style="max-width:800px;margin:0 auto;text-align:center" class="fade-up">
+      <div class="section-eyebrow">How We Work</div>
+      <h2 class="section-title">A process built on<br><em>trust and transparency.</em></h2>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:64px;border:1px solid var(--border)" class="fade-up">
+      <div class="service-item" style="text-align:center">
+        <div class="service-num" style="display:block;text-align:center">01</div>
+        <div class="service-name" style="font-size:20px">Discovery</div>
+        <div class="service-desc">We begin with an in-depth consultation — understanding your life, your needs, and your aesthetic instincts.</div>
+      </div>
+      <div class="service-item" style="text-align:center">
+        <div class="service-num" style="display:block;text-align:center">02</div>
+        <div class="service-name" style="font-size:20px">Concept</div>
+        <div class="service-desc">We develop spatial concepts, mood boards, material palettes, and furniture strategies for your review.</div>
+      </div>
+      <div class="service-item" style="text-align:center">
+        <div class="service-num" style="display:block;text-align:center">03</div>
+        <div class="service-name" style="font-size:20px">Design</div>
+        <div class="service-desc">Refined drawings, 3D visualisations, and detailed specifications — every element resolved before construction begins.</div>
+      </div>
+      <div class="service-item" style="text-align:center">
+        <div class="service-num" style="display:block;text-align:center">04</div>
+        <div class="service-name" style="font-size:20px">Realisation</div>
+        <div class="service-desc">We oversee execution closely, coordinating all trades and suppliers to deliver your space to the highest standard.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner fade-up">
+    <h2 class="section-title"><em>Ready to begin</em><br>your journey?</h2>
+    <p style="margin-top:16px">Schedule a consultation and let's explore what's possible together.</p>
+    <a href="#" class="btn-cta" onclick="showPage('contact')" style="margin-top:40px">Schedule a Consultation</a>
+  </section>
+
+</div><!-- end about -->
+
+<!-- ============ CONTACT PAGE ============ -->
+<div id="page-contact" class="page">
+
+  <div class="contact-section">
+
+    <!-- INFO SIDE -->
+    <div class="contact-info">
+      <div class="section-eyebrow">Get in Touch</div>
+      <h2 class="section-title" style="color:var(--ivory)">Let's create<br>something<br><em>together.</em></h2>
+      <p style="margin-top:28px">We work with a limited number of projects each year to ensure every client receives our full attention. Reach out to begin the conversation.</p>
+
+      <div class="contact-detail">
+        <div class="contact-detail-label">Email</div>
+        <div class="contact-detail-value"><a href="mailto:hi.nomastudio@gmail.com">hi.nomastudio@gmail.com</a></div>
+      </div>
+      <div class="contact-detail">
+        <div class="contact-detail-label">WhatsApp</div>
+        <div class="contact-detail-value"><a href="https://wa.me/628571414805">+62 857 1414 8805</a></div>
+      </div>
+      <div class="contact-detail">
+        <div class="contact-detail-label">Location</div>
+        <div class="contact-detail-value">Bandung &amp; Jakarta, Indonesia</div>
+      </div>
+      <div class="contact-detail">
+        <div class="contact-detail-label">Follow</div>
+        <div class="contact-social">
+          <a href="https://instagram.com/NOMASTUDIO__" class="social-link">Instagram</a>
+        </div>
+      </div>
+
+      <a href="https://wa.me/628571414805" class="whatsapp-btn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="opacity:0.8"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Chat on WhatsApp
+      </a>
+    </div>
+
+    <!-- FORM SIDE -->
+    <div class="contact-form">
+      <h3>Send an <em style="font-family:var(--serif);font-style:italic">Inquiry</em></h3>
+      <div id="contactFormContainer">
+        <div class="form-row">
+          <div class="form-group">
+            <label>First Name</label>
+            <input type="text" placeholder="Your first name" id="firstName">
+          </div>
+          <div class="form-group">
+            <label>Last Name</label>
+            <input type="text" placeholder="Your last name" id="lastName">
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" placeholder="hello@email.com" id="email">
+        </div>
+        <div class="form-group">
+          <label>Phone / WhatsApp</label>
+          <input type="tel" placeholder="+62 xxx xxxx xxxx" id="phone">
+        </div>
+        <div class="form-group">
+          <label>Service of Interest</label>
+          <select id="service">
+            <option value="">Select a service</option>
+            <option>Residential Interior Design</option>
+            <option>Commercial Interior Design</option>
+            <option>Interior Styling</option>
+            <option>Design &amp; Build Coordination</option>
+            <option>Furniture &amp; Material Consultation</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Project Location</label>
+          <input type="text" placeholder="City, area" id="location">
+        </div>
+        <div class="form-group">
+          <label>Tell us about your project</label>
+          <textarea placeholder="Describe your vision, timeline, or any questions you have..." id="message"></textarea>
+        </div>
+        <button class="form-submit" onclick="submitForm()">Send Inquiry</button>
+      </div>
+      <div class="form-success" id="formSuccess">
+        <p>Thank you.<br><em style="font-style:italic">We'll be in touch shortly.</em></p>
+      </div>
+    </div>
+  </div>
+
+</div><!-- end contact -->
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">
+    <img src="images/logo-light.png" alt="NOMA Studio">
+  </div>
+  <div class="footer-copy">© 2025 NOMA Studio. All rights reserved.</div>
+  <div class="footer-links">
+    <a href="https://instagram.com/NOMASTUDIO__" class="footer-link">Instagram</a>
+    <a href="mailto:hi.nomastudio@gmail.com" class="footer-link">Email</a>
+    <a href="https://wa.me/628571414805" class="footer-link">WhatsApp</a>
+  </div>
+</footer>
+
+
+<script src="script.js" defer></script>
+</body>
+</html>
